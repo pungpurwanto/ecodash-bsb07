@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EcoDash BSB-07 | Bank Sampah Berkah RT.07/08</title>
   <style>
+    * { box-sizing: border-box; }
     html, body {
       margin: 0;
       padding: 0;
@@ -15,22 +16,23 @@
     }
     .frame-wrapper {
       position: relative;
-      width: 100%;
+      width: 100vw;
       height: 100vh;
       overflow: hidden;
     }
     iframe {
       position: absolute;
-      top: -50px; /* Turunkan 16px lagi agar judul EcoDash BSB-07 tampil utuh */
+      top: -25px; /* Cukup menutupi garis tipis atas tanpa menyentuh teks EcoDash BSB-07 */
       left: 0;
-      width: 100%;
-      height: calc(100vh + 50px);
+      width: 100vw;
+      height: calc(100vh + 25px);
       border: none;
+      display: block;
     }
     @media (max-width: 768px) {
       iframe {
-        top: -58px;
-        height: calc(100vh + 58px);
+        top: -42px;
+        height: calc(100vh + 42px);
       }
     }
   </style>
