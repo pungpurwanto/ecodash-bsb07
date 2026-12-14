@@ -3,54 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycbxRdFuu17zmcNhW9T9llKjYsV5HL01qbI48pnUGUCJyR5Z_7FfYReaoll7C5Xnu9AQDug/exec">
   <title>EcoDash BSB-07 | Bank Sampah Berkah RT.07/08</title>
   <style>
-    * { box-sizing: border-box; }
-    body {
+    html, body {
       margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: linear-gradient(135deg, #064e3b 0%, #059669 100%);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      color: #ffffff;
-      text-align: center;
-      padding: 20px;
-    }
-    .card {
-      background: rgba(255, 255, 255, 0.12);
-      backdrop-filter: blur(8px);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      border-radius: 16px;
-      padding: 32px 28px;
-      max-width: 440px;
+      padding: 0;
       width: 100%;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+      height: 100%;
+      overflow: hidden;
+      background-color: #064e3b;
     }
-    h1 { font-size: 1.45rem; margin: 0 0 8px; }
-    p { font-size: 0.92rem; opacity: 0.92; margin: 0 0 22px; line-height: 1.5; }
-    .btn {
-      display: inline-block;
-      background: #ffffff;
-      color: #064e3b;
-      font-weight: 700;
-      text-decoration: none;
-      padding: 12px 24px;
-      border-radius: 10px;
-      font-size: 0.95rem;
+    .frame-wrapper {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+    }
+    iframe {
+      position: absolute;
+      top: -36px; /* Sembunyikan banner Google di desktop */
+      left: 0;
+      width: 100%;
+      height: calc(100vh + 36px);
+      border: none;
+    }
+    @media (max-width: 768px) {
+      iframe {
+        top: -54px; /* Sembunyikan banner 2 baris di layar HP */
+        height: calc(100vh + 54px);
+      }
     }
   </style>
-  <script>
-    window.location.replace("https://script.google.com/macros/s/AKfycbxRdFuu17zmcNhW9T9llKjYsV5HL01qbI48pnUGUCJyR5Z_7FfYReaoll7C5Xnu9AQDug/exec");
-  </script>
 </head>
 <body>
-  <div class="card">
-    <h1>♻️ EcoDash BSB-07</h1>
-    <p>Mengarahkan ke Dashboard Monitoring Sampah Non-Organik Bank Sampah Berkah RT.07/08...</p>
-    <a class="btn" href="https://script.google.com/macros/s/AKfycbxRdFuu17zmcNhW9T9llKjYsV5HL01qbI48pnUGUCJyR5Z_7FfYReaoll7C5Xnu9AQDug/exec">Buka Dashboard Sekarang</a>
+  <div class="frame-wrapper">
+    <iframe src="https://script.google.com/macros/s/AKfycbxRdFuu17zmcNhW9T9llKjYsV5HL01qbI48pnUGUCJyR5Z_7FfYReaoll7C5Xnu9AQDug/exec" allowfullscreen></iframe>
   </div>
 </body>
 </html>
